@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BCI CS Paper-2</title>
+<meta name="description" content="Bilingual (English + Hindi) study site for RSSB Rajasthan Basic Computer Instructor (BCI) Paper-2 Computer Science — lessons, diagrams, interactive tools, topic quizzes and mock tests.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%234f46e5'/><text x='50' y='66' font-size='46' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>CS</text></svg>">
+<script>
+  (function(){try{var t=localStorage.getItem('bci:theme');t=t?JSON.parse(t):null;if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+</head>
+<body data-lang="en">
+<header class="header">
+  <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  <a href="#/" class="brand">
+    <span class="brand-logo">CS</span>
+    <span class="brand-text">BCI Paper-2 <span class="full">Computer Science</span><small>बेसिक कंप्यूटर अनुदेशक · RSSB Rajasthan</small></span>
+  </a>
+  <div class="search">
+    <input id="searchInput" type="search" placeholder="Search topics, terms… / खोजें…" autocomplete="off" aria-label="Search">
+    <div class="search-results" id="searchResults"></div>
+  </div>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button data-lang="en" title="English">EN</button>
+    <button data-lang="hi" title="हिंदी">हिं</button>
+    <button data-lang="both" title="English + हिंदी">EN+हिं</button>
+  </div>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle theme" title="Light / Dark">🌙</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="main" id="main"></main>
+</div>
+<button class="icon-btn back-top" id="backTop" aria-label="Back to top">↑</button>
+<div class="toast" id="toast"></div>
+
+<!-- unit content files -->
+<script src="data/u01.js"></script>
+<script src="data/u02a.js"></script>
+<script src="data/u02b.js"></script>
+<script src="data/u02c.js"></script>
+<script src="data/u02d.js"></script>
+<script src="data/u02f.js"></script>
+<script src="data/u02g.js"></script>
+<script src="data/u03.js"></script>
+<script src="data/u04.js"></script>
+<script src="data/u05.js"></script>
+<script src="data/u06.js"></script>
+<script src="data/u07.js"></script>
+<script src="data/u07b.js"></script>
+<script src="data/u07c.js"></script>
+<script src="data/u07d.js"></script>
+<script src="data/u08.js"></script>
+<script src="data/u09.js"></script>
+<script src="data/u10.js"></script>
+<script src="data/glossary.js"></script>
+
+<script src="assets/widgets.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
